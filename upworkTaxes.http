@@ -1,0 +1,6 @@
+@upworkTaxes_HostAddress = http://localhost:5136
+
+GET {{upworkTaxes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
